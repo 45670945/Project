@@ -981,6 +981,30 @@ footer p {
         width: 300px;
         height: 300px;
     }
+    .hero-social {
+    display: flex;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.hero-social .social-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.hero-social .social-icon:hover {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border-color: transparent;
+    transform: translateY(-3px);
+}
     
     .frame-decoration {
         width: 50px;
